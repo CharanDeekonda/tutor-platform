@@ -1,0 +1,102 @@
+{
+  "students": [
+    {
+      "fullName": "Charan Sai Deekonda",
+      "dob": "2004-06-03",
+      "phone": "8341059364",
+      "email": "charandeekonda05@gmail.com",
+      "age": "21",
+      "fieldOfStudy": "engineering",
+      "passingYear": "2026",
+      "courses": [
+        "Full Stack",
+        "Java DSA",
+        "AIML",
+        "Data Science"
+      ],
+      "mode": "Online",
+      "id": 1
+    }
+  ],
+  "tutors": [
+    {
+      "id": 1,
+      "name": "Priya Sharma",
+      "field": "Full Stack Development, Web Technologies",
+      "bio": "Priya is a seasoned developer with over 10 years of experience building scalable web applications. She is passionate about teaching the next generation of coders.",
+      "image": "https://placehold.co/100x100/1F2937/FACC15?text=PS"
+    },
+    {
+      "id": 2,
+      "name": "Rohan Verma",
+      "field": "Data Structures, Algorithms, Java",
+      "bio": "An IIT graduate and competitive programming enthusiast, Rohan excels at breaking down complex algorithmic problems into simple, understandable concepts.",
+      "image": "https://placehold.co/100x100/1F2937/FACC15?text=RV"
+    },
+    {
+      "id": 3,
+      "name": "Anjali Mehta",
+      "field": "AI, Machine Learning, Data Science",
+      "bio": "Anjali holds a Ph.D. in Artificial Intelligence and has worked on cutting-edge ML projects. She loves mentoring students in the fascinating world of data.",
+      "image": "https://placehold.co/100x100/1F2937/FACC15?text=AM"
+    },
+    {
+      "id": 4,
+      "name": "Vikram Singh",
+      "field": "Cybersecurity, Network Protocols",
+      "bio": "Vikram is a certified ethical hacker with a passion for digital security. He provides hands-on training to prepare students for real-world security challenges.",
+      "image": "https://placehold.co/100x100/1F2937/FACC15?text=VS"
+    }
+  ],
+  "courses": [
+    {
+      "id": "Full Stack",
+      "title": "Full Stack Development",
+      "description": "Master both front-end and back-end technologies to build complete web applications. This course covers HTML, CSS, JavaScript, React, Node.js, and databases.",
+      "tutorId": 1,
+      "Link": "https://www.geeksforgeeks.org/websites-apps/fullstack-web-development/"
+    },
+    {
+      "id": "Java DSA",
+      "title": "Data Structures & Algorithms in Java",
+      "description": "Strengthen your programming foundation by mastering essential data structures and algorithms using Java, preparing you for technical interviews at top companies.",
+      "tutorId": 2,
+      "Link": "https://www.geeksforgeeks.org/dsa/dsa-in-java/"
+    },
+    {
+      "id": "Web Development",
+      "title": "Advanced Web Development",
+      "description": "Dive deep into the core technologies of the modern web. This course focuses on building responsive, high-performance websites from the ground up.",
+      "tutorId": 1,
+      "Link": "https://www.geeksforgeeks.org/web-tech/web-technology/"
+    },
+    {
+      "id": "AIML",
+      "title": "Artificial Intelligence & Machine Learning",
+      "description": "Explore the fundamentals of AI and ML. Learn about neural networks, natural language processing, and computer vision to build intelligent systems.",
+      "tutorId": 3,
+      "Link": "https://www.geeksforgeeks.org/artificial-intelligence/aiml-introduction/"
+    },
+    {
+        "id": "GenAI",
+        "title": "Generative AI Fundamentals",
+        "description": "Learn the core concepts behind generative models like GPT and DALL-E. This course covers transformers, diffusion models, and prompt engineering.",
+        "tutorId": 3,
+        "Link": "https://www.geeksforgeeks.org/introduction-to-generative-ai/"
+    },
+    {
+      "id": "Data Science",
+      "title": "Data Science with Python",
+      "description": "Learn to analyze data, create beautiful visualizations, and use machine learning models. This course covers Pandas, NumPy, Matplotlib, and Scikit-learn.",
+      "tutorId": 3,
+      "Link": "https://www.geeksforgeeks.org/data-science/data-science/"
+    },
+    {
+      "id": "Cybersecurity",
+      "title": "Cybersecurity Essentials",
+      "description": "Understand the basics of cybersecurity, including threat analysis, network security, cryptography, and ethical hacking principles to protect digital assets.",
+      "tutorId": 4,
+      "Link": "https://www.geeksforgeeks.org/ethical-hacking/cyber-security-tutorial/"
+    }
+  ]
+}

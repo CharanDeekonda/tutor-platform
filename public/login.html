@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Tutor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo">Tutor</div>
+        <div class="user-display" id="userDisplay"></div>
+    </header>
+
+    <main class="content-wrapper">
+        <div class="form-container login-container">
+            <div class="form-header">
+                <h1>Student Login</h1>
+                <p>Welcome back! Please enter your email to sign in.</p>
+            </div>
+
+            <form id="loginForm">
+                <div class="form-grid">
+                    <div class="input-group full-width">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                    </div>
+                </div>
+                <button type="submit" class="submit-btn">Sign In</button>
+            </form>
+
+            <!-- Link to switch to the registration page -->
+            <div class="form-switcher">
+                <p>New to Tutor?</p>
+                <a href="register.html" class="switch-btn">Create a New Account</a>
+            </div>
+        </div>
+    </main>
+
+    <script src="login.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | Tutor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo">Tutor</div>
+        <div class="user-display" id="userDisplay"></div>
+    </header>
+
+    <main class="content-wrapper">
+        <div class="form-container">
+            <div class="form-header">
+                <h1>Student Registration</h1>
+                <p>Join our platform and start your learning journey today!</p>
+            </div>
+
+            <form id="registrationForm">
+                <div class="form-grid">
+                    <div class="input-group">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName" name="fullName" placeholder="e.g., Alex Doe" required></div>
+                   
+                    <div class="input-group">
+                        <label for="dob">Date of Birth</label>
+                        <input type="date" id="dob" name="dob" required></div>
+                    
+                    <div class="input-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="e.g., 9876543210" pattern="[0-9]{10}" required></div>
+                    
+                    <div class="input-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" required></div>
+                   
+                    <div class="input-group">
+                        <label for="age">Age</label>
+                        <input type="number" id="age" name="age" min="10" max="100" placeholder="e.g., 18" required></div>
+                    
+                    <div class="input-group">
+                        <label for="fieldOfStudy">Field of Study</label>
+                        <select id="fieldOfStudy" name="fieldOfStudy" required>
+                            <option value="" disabled selected>Select your field...</option>
+                            <option value="commerce">Commerce</option>
+                            <option value="arts">Arts / Humanities</option>
+                            <option value="engineering">Engineering</option>
+                            <option value="medicine">Medicine</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="input-group full-width">
+                        <label for="passingYear">Expected Year of Passing</label>
+                        <select id="passingYear" name="passingYear" required>
+                            <option value="" disabled selected>Select a year...</option>
+                        </select>
+                    </div>
+                    
+                    <div class="input-group full-width">
+                        <div class="options-group">
+                            <p class="options-group-title">Interested Courses</p>
+                            <div class="checkbox-container">
+                                <div class="checkbox-item">
+                                    <input type="checkbox" id="fullstack" name="courses" value="Full Stack">
+                                    <label for="fullstack">Full Stack</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" id="javadsa" name="courses" value="Java DSA">
+                                    <label for="javadsa">Java DSA</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" id="webdev" name="courses" value="Web Development">
+                                    <label for="webdev">Web Development</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" id="aiml" name="courses" value="AIML">
+                                    <label for="aiml">AIML</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" id="genai" name="courses" value="GenAI">
+                                    <label for="genai">GenAI</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" id="datascience" name="courses" value="Data Science">
+                                    <label for="datascience">Data Science</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" id="cybersecurity" name="courses" value="Cybersecurity">
+                                    <label for="cybersecurity">Cybersecurity</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" id="database" name="courses" value="database">
+                                    <label for="database">Database(MY SQL)</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" id="promptengineering" name="courses" value="Prompt Engineering">
+                                    <label for="promptengineering">Prompt Engineering</label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="input-group full-width">
+                        <div class="options-group">
+                            <p class="options-group-title">Preferred Mode</p>
+                            <div class="radio-container">
+                                <div class="radio-item">
+                                    <input type="radio" id="online" name="mode" value="Online" checked>
+                                    <label for="online">Online</label>
+                                </div>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button type="submit" class="submit-btn">Register & Sign In</button>
+            </form>
+             <div class="form-switcher">
+                <p>Already have an account?</p>
+                <a href="login.html" class="switch-btn-secondary">Login Here</a>
+            </div>
+        </div>
+    </main>
+    <script src="register.js"></script>
+</body>
+</html>
+

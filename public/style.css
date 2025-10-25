@@ -1,0 +1,416 @@
+/*Global Variables & Body Styling*/
+:root {
+    --primary-color: #facc15; 
+    --primary-hover: #eab308; 
+    --background-dark: #1f2937; 
+    --background-body: #111827; 
+    --text-light: #d1d5db; 
+    --border-color: #4b5563; 
+}
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--background-body);
+    color: white;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/*Header Styling*/
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: var(--background-dark);
+    box-sizing: border-box; 
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0; 
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.user-display {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/*Centering Wrapper for Page Content*/
+.content-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 100px 20px 20px;
+}
+
+/*Form Container for Login and Register*/ 
+.form-container {
+    background-color: var(--background-dark);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+    width: 100%;
+    max-width: 700px;
+}
+
+.form-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.form-header h1 {
+    color: var(--primary-color);
+    font-size: 40px;
+    margin: 0 0 10px 0;
+}
+
+.form-header p {
+    color: var(--text-light);
+    font-size: 16px;
+    margin: 0;
+}
+
+/*Form Grid Layout (Mainly for Register Page)*/
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+/*Input & Option Groups*/
+.input-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px; /* Provides spacing for login form */
+}
+
+
+.input-group.full-width {
+    grid-column: 1 / -1;
+}
+
+.input-group label {
+    font-weight: 600;
+    color: white;
+    margin-bottom: 8px;
+}
+
+.input-group input,
+.input-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    font-size: 16px;
+    background-color: #374151;
+    color: white;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.input-group input::placeholder {
+    color: var(--text-light);
+    opacity: 0.7;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(250, 204, 21, 0.4);
+}
+
+.options-group {
+    padding: 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+}
+
+.options-group-title {
+    font-weight: 600;
+    color: white;
+    margin-bottom: 12px;
+}
+
+.checkbox-container, .radio-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.checkbox-item, .radio-item {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.checkbox-item input, .radio-item input {
+    margin-right: 8px;
+    cursor: pointer;
+    width: 18px;
+    height: 18px;
+    accent-color: var(--primary-color);
+}
+
+/*Submit Button Styling*/
+.submit-btn {
+    width: 100%;
+    /* justify-content: center;
+    text-align: center; */
+    padding: 15px;
+    background-color: var(--primary-color);
+    color: var(--background-dark);
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.2s;
+}
+
+.submit-btn:hover {
+    background-color: var(--primary-hover);
+}
+
+/*Login/Register Switcher Links*/
+.form-switcher {
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border-color);
+}
+
+.form-switcher p {
+    margin: 0 0 10px 0;
+    color: var(--text-light);
+}
+
+.switch-btn, .switch-btn-secondary {
+    color: var(--primary-color);
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+}
+.switch-btn:hover, .switch-btn-secondary:hover {
+    text-decoration: underline;
+}
+
+/*Dashboard Styling*/
+.dashboard-container {
+    background-color: var(--background-dark);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+    width: 100%;
+    max-width: 900px;
+    text-align: center;
+}
+
+.dashboard-container h1 {
+    color: var(--primary-color);
+}
+
+.divider {
+    border: 0;
+    height: 1px;
+    background-color: var(--border-color);
+    margin: 30px 0;
+}
+
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+    text-align: left;
+}
+
+.course-card {
+    background-color: #374151;
+    padding: 30px;
+    border-radius: 8px;
+    /* border-left: 5px solid var(--primary-color); */
+}
+
+.course-card h3 {
+    margin: 0 0 10px 0;
+    color: white;
+}
+
+.course-card p {
+    color: var(--text-light);
+    margin: 0 0 20px 0;
+    font-size: 14px;
+}
+
+.course-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: var(--primary-color);
+    color: var(--background-dark);
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    display: block;
+    text-align: center;
+    text-decoration: none;
+}
+
+.course-btn:hover {
+    background-color: var(--primary-hover);
+}
+
+/*Logout Button*/
+.logout-btn {
+    max-width: 200px; 
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 30px;
+    background-color: #4b5563; 
+    color: white;
+}
+.logout-btn:hover {
+    background-color: #6b7280;
+}
+
+/*Course Details Page Styling*/
+.page-container {
+    background-color: var(--background-dark);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+    width: 100%;
+    max-width: 900px;
+    text-align: left;
+}
+
+.page-title {
+    color: var(--primary-color);
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 36px;
+}
+
+.back-to-dashboard {
+    display: inline-block;
+    margin-bottom: 30px;
+    color: var(--text-light);
+    text-decoration: none;
+    font-weight: 500;
+}
+.back-to-dashboard:hover {
+    color: gray;
+}
+
+.course-section {
+    background-color: #111827;
+    padding: 30px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    /* border-left: 5px solid var(--primary-color); */
+}
+.course-section:last-child {
+    margin-bottom: 0;
+}
+
+.course-title {
+    margin: 0 0 10px 0;
+    font-size: 28px;
+    color: white;
+}
+
+.course-description {
+    color: var(--text-light);
+    margin: 0 0 30px 0;
+    line-height: 1.6;
+}
+
+.tutor-details h4 {
+    margin: 0 0 15px 0;
+    font-size: 18px;
+    color: var(--text-light);
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 10px;
+}
+
+.tutor-profile {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 15px;
+}
+
+.tutor-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 3px solid var(--border-color);
+}
+
+.tutor-name {
+    margin: 0 0 5px 0;
+    font-size: 22px;
+    color: white;
+}
+
+.tutor-expertise {
+    margin: 0;
+    color: var(--primary-color);
+    font-style: italic;
+}
+
+.tutor-bio {
+    color: var(--text-light);
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.join-session-btn {
+    display: inline-block;
+    width: 100%;
+    max-width: 300px;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    background-color: var(--primary-color);
+    color: var(--background-dark);
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.2s;
+}
+
+.join-session-btn:hover {
+    background-color: var(--primary-hover);
+}
+
+@media (max-width: 768px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+    .form-container, .dashboard-container, .page-container {
+        padding: 25px;
+    }
+    .main-header {
+        padding: 15px 20px;
+    }
+    .logo {
+        font-size: 24px;
+    }
+}
+

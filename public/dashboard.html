@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Tutor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo">Tutor</div>
+        <!-- user's name -->
+        <div class="user-display" id="userDisplay"></div>
+    </header>
+    <main class="content-wrapper">
+        <div class="dashboard-container">
+            <h1 id="welcomeMessage">Welcome to your Dashboard!</h1>
+            <p>Here you can find and access all of your enrolled courses.</p>
+            
+            <hr class="divider">
+
+            <h2>Your Enrolled Courses</h2>
+            <div id="courses-container" class="courses-grid">
+            </div>
+            
+            <button id="logoutBtn" class="submit-btn logout-btn">Logout</button>
+        </div>
+    </main>
+    <script src="dashboard.js"></script>
+</body>
+</html>
+
